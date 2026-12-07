@@ -1,0 +1,37 @@
+# Secrets / API keys
+.env
+.env.*
+*.key
+secrets.json
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Downloaded data cache (re-fetched by fpl_ai/history.py)
+data/vaastav/
+!.env.example
+*.pem
+credentials*.json
+.claude/
+
+# Runtime outputs (logs can contain local paths and error dumps)
+data/logs/
+data/runs/
+data/decisions/
+data/reports/
+backtest/

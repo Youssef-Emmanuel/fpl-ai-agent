@@ -1,0 +1,17 @@
+{
+  "gameweeks_logged": 4,
+  "rows": 1422,
+  "learned_weight": 0.5,
+  "learned": {
+    "start_frac": -0.9231630180801097,
+    "net_frac": 0.7663056737208009
+  },
+  "prior": {
+    "start_frac": 0.6,
+    "net_frac": 3.0
+  },
+  "used": {
+    "start_frac": -0.16158150904005486,
+    "net_frac": 1.8831528368604005
+  }
+}
